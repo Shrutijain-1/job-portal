@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Job Portal</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>Job Listing Portal</h1>
+</header>
+
+<div class="container">
+
+<div class="filter">
+<label>Filter by Category:</label>
+<select id="categoryFilter">
+<option value="all">All</option>
+<option value="IT">IT</option>
+<option value="Marketing">Marketing</option>
+<option value="Finance">Finance</option>
+<option value="Design">Design</option>
+</select>
+</div>
+
+<div class="jobs" id="jobList"></div>
+
+<div class="form-container" id="applicationForm">
+
+<h2 id="jobTitle">Apply for Job</h2>
+
+<form id="applyForm">
+
+<input type="text" placeholder="Full Name" required>
+
+<input type="email" placeholder="Email" required>
+
+<input type="tel" placeholder="Phone Number" required>
+
+<input type="file">
+
+<textarea placeholder="Cover Letter"></textarea>
+
+<button type="submit" class="submit">Submit Application</button>
+
+</form>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
